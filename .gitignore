@@ -1,0 +1,36 @@
+# Credentials — never commit
+.env
+*.env
+
+# Large data files (ham veri ve CSV çıktıları git'e gitmez)
+data/*.json
+data/*.jsonl
+data/*.gz
+data/*.zip
+exports/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+CLAUDE.md
