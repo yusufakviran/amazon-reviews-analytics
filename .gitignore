@@ -3,10 +3,7 @@
 *.env
 
 # Large data files (ham veri ve CSV çıktıları git'e gitmez)
-data/*.json
-data/*.jsonl
-data/*.gz
-data/*.zip
+data/raw/
 exports/*.csv
 
 # Python
